@@ -1,0 +1,27 @@
+{
+  "name": "ema-trading-terminal",
+  "version": "3.0.0",
+  "private": true,
+  "engines": { "node": ">=18.0.0" },
+  "scripts": {
+    "dev":   "vercel dev",
+    "build": "react-scripts build",
+    "start": "react-scripts start",
+    "test":  "react-scripts test"
+  },
+  "dependencies": {
+    "axios":              "^1.7.2",
+    "mongoose":           "^8.5.1",
+    "nodemailer":         "^6.9.14",
+    "technicalindicators":"^3.1.0",
+    "react":              "^18.3.1",
+    "react-dom":          "^18.3.1",
+    "react-scripts":      "5.0.1",
+    "web-vitals":         "^3.5.2"
+  },
+  "browserslist": {
+    "production": [">0.2%","not dead","not op_mini all"],
+    "development":["last 1 chrome version","last 1 firefox version","last 1 safari version"]
+  },
+  "eslintConfig": { "extends": ["react-app"] }
+}
